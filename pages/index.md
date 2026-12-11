@@ -24,3 +24,9 @@ Briefly:
 
 Would you like to request a feature or contribute?
 [Open an issue]({{ site.repo }}/issues)
+
+Need a DNS server for your home lab or small business?
+We have released DemandDNS, a DNS server for macOS and Windows.
+[Check out DemandDNS][demanddns]
+
+[demanddns]: https://www.demanddns.com
